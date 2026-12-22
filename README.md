@@ -46,13 +46,13 @@ The universities listed above describe individual team members’ academic backg
 
 *Independent undergraduate study · Public · MIT*
 
-I worked through static axle loads and longitudinal and lateral load transfer, modelled suspension components in SolidWorks, and developed Python simulations with AI assistance. I compared an analytical free-vibration solution with numerical integration, then examined the effect of damping on body acceleration and suspension travel.
+I worked through static axle loads and longitudinal and lateral load transfer, modelled and assembled a double-wishbone suspension with a pushrod and rocker in SolidWorks, and developed Python simulations with AI assistance. I compared an analytical free-vibration solution with numerical integration, then examined the effect of damping on body acceleration and suspension travel.
 
 For a 40 mm road depression, the lowest acceleration in a 100-case sweep occurred at the lowest damping tested. It also required more travel than the baseline. This trade-off made the choice of performance measure as important as the parameter sweep itself.
 
 | [SolidWorks assembly study](https://github.com/Yedrake666/race-car-dynamics/blob/main/cad/README.md) | [Python simulation and results](https://github.com/Yedrake666/race-car-dynamics#simulation-and-results) |
 | --- | --- |
-| ![Double-wishbone assembly](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/cad/assembly.png) | ![Road and body displacement](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/results/figure-2.png) |
+| ![Double-wishbone suspension with upright, pushrod and rocker](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/cad/final-assembly.png) | ![Road and body displacement](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/results/figure-2.png) |
 
 ## Additional Engineering Experience
 
