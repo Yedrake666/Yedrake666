@@ -7,7 +7,7 @@ I design interfaces, build prototypes with AI assistance, and test how software 
 
 One question I’d like to explore is **how an agent can check its own work after editing a CAD model**. For example, if it moves a mounting hole through a Model Context Protocol (MCP) tool, can it verify that the part still satisfies its dimensional constraints?
 
-## Selected projects
+## AI, Software & Entrepreneurship
 
 ### GoodIdeasDW
 *Founder, Product Designer & Project Lead · Working prototype · Private / Closed source*
@@ -38,13 +38,30 @@ A balance question emerged from the simulations. Could a player skip a role assi
 
 **Tools** — Godot 4.5, GDScript and fixed-seed simulations.
 
-## Research interests and skills
+The universities listed above describe individual team members’ academic backgrounds. They do not imply institutional partnerships or endorsement. The three software projects are private and closed-source. Selected materials may be available on request, subject to authorization.
 
-- **AI systems** — LLM tool use and evaluation, MCP, human–AI interaction and AI-assisted software engineering.
-- **Engineering design** — CAD automation, autonomous systems and aerospace applications.
-- **Foundations** — Java and Python, basic scientific computing in MATLAB, and basic CAD modelling in SolidWorks.
-- **Project experience** — Interaction design, functional testing and coordination across international teams.
+## Engineering & Computational Projects
 
-The universities listed above describe individual team members’ academic backgrounds. They do not imply institutional partnerships or endorsement.
+### [Race Car Dynamics & Engineering Simulation](https://github.com/Yedrake666/race-car-dynamics)
 
-All three project repositories are private and closed-source. Selected materials may be available on request, subject to authorization.
+*Independent undergraduate study · Public · MIT*
+
+I worked through static axle loads and longitudinal and lateral load transfer, modelled suspension components in SolidWorks, and developed Python simulations with AI assistance. I compared an analytical free-vibration solution with numerical integration, then examined the effect of damping on body acceleration and suspension travel.
+
+For a 40 mm road depression, the lowest acceleration in a 100-case sweep occurred at the lowest damping tested. It also required more travel than the baseline. This trade-off made the choice of performance measure as important as the parameter sweep itself.
+
+| [SolidWorks assembly study](https://github.com/Yedrake666/race-car-dynamics/blob/main/cad/README.md) | [Python simulation and results](https://github.com/Yedrake666/race-car-dynamics#simulation-and-results) |
+| --- | --- |
+| ![Double-wishbone assembly](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/cad/assembly.png) | ![Road and body displacement](https://raw.githubusercontent.com/Yedrake666/race-car-dynamics/main/results/figure-2.png) |
+
+## Additional Engineering Experience
+
+### Aerospace Wing Box Modeling
+
+A SolidWorks-based engineering exercise focused on fundamental aerospace structural modeling and mechanical assembly. Through this project, I gained hands-on experience in parametric modeling, geometric constraints, extrusion, mirroring, component assembly, and interference checking.
+
+---
+
+**Research interests** · AI agents, LLM tool use and evaluation, MCP, human–AI interaction, AI-assisted software engineering, CAD automation, autonomous systems and aerospace applications.
+
+**Skills** · Foundational Java and Python, basic scientific computing in MATLAB, basic CAD modelling in SolidWorks, interaction design, software testing and international team coordination.
